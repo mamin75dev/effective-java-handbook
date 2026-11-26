@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output and generated files
+/.build/
+coverage/
+*.tsbuildinfo
+
+# Local backend data and settings
+/.data/
+.env
+.env.*
+!.env.example
+*.log
